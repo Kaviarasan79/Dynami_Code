@@ -6,7 +6,7 @@
 # This avoids CORS and does not depend on VITE_API_URL at build time.
 [[redirects]]
   from = "/api/*"
-  to = "https://dynamicode-api.onrender.com/api/:splat"
+  to = "https://dynami-code.onrender.com/api/:splat"
   status = 200
   force = true
 
